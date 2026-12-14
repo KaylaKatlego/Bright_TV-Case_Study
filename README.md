@@ -2,7 +2,7 @@
 
 **Business intelligence · Audience segmentation · Viewing behaviour · Content performance**
 
-`Excel` · `Data Studio` · `Databricks` · `SQL` · `Power BI` · `Miro`
+`Excel` · `Data Studio` · `Databricks` · `SQL` · `Power BI` · `Miro` · `Lovable`
 
 ## Project overview
 
